@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usb-boot-enabler"
+version = "1.0.0"
+description = "Enable USB boot on Raspberry Pi OS drives"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+usb-boot-enabler = "usb_boot_enabler.cli:run"
+
+[tool.setuptools.packages.find]
+include = ["usb_boot_enabler*"]
